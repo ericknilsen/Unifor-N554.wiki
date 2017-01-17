@@ -1,13 +1,13 @@
 ## N554 - Tecnologias Internet I
 
-### Plano de ensino
+### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNcVJRR19iM1FkNTQ/view?usp=sharing)
 
 ### Notas
 
 ### Datas importantes
-- 29/09/2016 - Prova 1
-- 24/11/2016 - Implementação SPA
-- 29/11/2016 - Seminários
+- 28/03/2017 - Trabalho de implementação - Parte 1
+- 08/06/2017 - Trabalho de implementação - Parte 2
+
 
 ### Notas de aulas
 
