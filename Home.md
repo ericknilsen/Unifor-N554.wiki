@@ -35,5 +35,7 @@ Aula 06 - Controle de versão de software com GitHub
 
 [Aplicação SPA completa](https://github.com/ericknilsen/Aulas/wiki/Manual-Aplica%C3%A7%C3%A3o-SPA-Completa)
 
+[Controle de versão](https://github.com/ericknilsen/Unifor-T185/wiki/Aula-09:-Controle-de-Vers%C3%A3o)
+
 [GitHub e Eclipse](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
 
