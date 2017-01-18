@@ -25,7 +25,15 @@ Aula 05 - Persistência ORM com JPA
 
 Aula 06 - Controle de versão de software com GitHub
 
-### Trabalhos
+### Laboratório
 
-- 
+[Arquitetura SPA](https://raw.githubusercontent.com/ericknilsen/SAD/master/doc/arquitetura.png)
+
+[Criação do ambiente de desenvolvimento](https://github.com/ericknilsen/Aulas/wiki/Manual-Ambiente)
+
+[Aplicação AngularJS](https://github.com/ericknilsen/Aulas/wiki/Manual-AngularJS)
+
+[Aplicação SPA completa](https://github.com/ericknilsen/Aulas/wiki/Manual-Aplica%C3%A7%C3%A3o-SPA-Completa)
+
+[GitHub e Eclipse](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
 
