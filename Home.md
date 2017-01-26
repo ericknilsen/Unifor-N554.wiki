@@ -11,7 +11,7 @@
 
 ### Notas de aulas
 
-Aula 00 - Apresentação da disciplina
+[Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1IdyD_foihd9d6T9MOIFacBv8MrsZHHuduoWcekaTXDY/edit?usp=sharing)
 
 Aula 01 - Aplicações Web
 
