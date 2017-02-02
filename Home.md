@@ -39,3 +39,14 @@ Aula 06 - Controle de versão de software com GitHub
 
 [GitHub e Eclipse](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
 
+
+
+### Equipes
+
+Equipe 01: Vinicius Magalhães
+
+Equipe 02: Maria
+
+Equipe 03: Amanda
+
+Equipe 04: Guilherme Henrique e Elieudo
