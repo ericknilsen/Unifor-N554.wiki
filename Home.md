@@ -15,7 +15,7 @@
 
 [Aula 01 - Aplicações Web](https://docs.google.com/presentation/d/1pSvux1Y71-Pd5dcIhivQwvQPyDgsdN6o77qGTB-9Nn0/edit?usp=sharing)
 
-Aula 02 - Desenvolvimento de aplicações front-end com AngularJS e Bootstrap
+[Aula 02 - Desenvolvimento de aplicações front-end com AngularJS e Bootstrap](https://docs.google.com/presentation/d/1A4UyPmCGGxI_YcQVSr7AI2ZKXW8Hhr3rW6kdiB-5mh8/edit?usp=sharing)
 
 Aula 03 - Serviços Web
 
