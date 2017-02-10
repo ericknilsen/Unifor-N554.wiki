@@ -2,7 +2,7 @@
 
 ### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNcVJRR19iM1FkNTQ/view?usp=sharing)
 
-### Notas
+### [Notas](https://docs.google.com/spreadsheets/d/1ORiRykjmRlESNO-kpZp3VPIh-j4_APGBxp1dZO9BOlQ/edit?usp=sharing)
 
 ### Datas importantes
 - 28/03/2017 - Trabalho de implementação - Parte 1
