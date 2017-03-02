@@ -17,7 +17,7 @@
 
 [Aula 02 - Desenvolvimento de aplicações front-end com AngularJS e Bootstrap](https://docs.google.com/presentation/d/1A4UyPmCGGxI_YcQVSr7AI2ZKXW8Hhr3rW6kdiB-5mh8/edit?usp=sharing)
 
-Aula 03 - Serviços Web
+[Aula 03 - Serviços Web](https://docs.google.com/presentation/d/1H-eaO_tdGO_5-9fLO5L_MDa1NXpI5_OmA5hu1k2tzps/edit?usp=sharing)
 
 Aula 04 - Construção de componentes de negócio com EJB
 
