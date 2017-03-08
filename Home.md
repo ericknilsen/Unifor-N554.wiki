@@ -5,8 +5,8 @@
 ### [Notas](https://docs.google.com/spreadsheets/d/1ORiRykjmRlESNO-kpZp3VPIh-j4_APGBxp1dZO9BOlQ/edit?usp=sharing)
 
 ### Datas importantes
-- 28/03/2017 - Trabalho de implementação - Parte 1
-- 08/06/2017 - Trabalho de implementação - Parte 2
+- 30/03/2017 - Trabalho de implementação - Parte 1 (Protótipo - telas, menu e navegação)
+- 08/06/2017 - Trabalho de implementação - Parte 2 (Back-end, integração com a camada de visão)
 
 
 ### Notas de aulas
@@ -45,8 +45,6 @@ Aula 06 - Controle de versão de software com GitHub
 
 Equipe 01: Vinicius Magalhães
 
-Equipe 02: Maria
+Equipe 02: Maria e Amanda
 
-Equipe 03: Amanda
-
-Equipe 04: Guilherme Henrique e Elieudo
+Equipe 03: Guilherme Henrique e Elieudo
