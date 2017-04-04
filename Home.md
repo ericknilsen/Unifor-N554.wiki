@@ -19,11 +19,10 @@
 
 [Aula 03 - Serviços Web](https://docs.google.com/presentation/d/1H-eaO_tdGO_5-9fLO5L_MDa1NXpI5_OmA5hu1k2tzps/edit?usp=sharing)
 
-Aula 04 - Construção de componentes de negócio com EJB
+[Aula 04 - Construção de componentes de negócio com EJB](https://docs.google.com/presentation/d/1_gXL01LPoWDCpHVMQv8KYeOMVyVXdz6NlQ4OiAgsKfA/edit?usp=sharing)
 
 Aula 05 - Persistência ORM com JPA
 
-Aula 06 - Controle de versão de software com GitHub
 
 ### Laboratório
 
@@ -38,13 +37,3 @@ Aula 06 - Controle de versão de software com GitHub
 [Controle de versão](https://github.com/ericknilsen/Unifor-T185/wiki/Aula-09:-Controle-de-Vers%C3%A3o)
 
 [GitHub e Eclipse](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
-
-
-
-### Equipes
-
-Equipe 01: Vinicius Magalhães
-
-Equipe 02: Maria e Amanda
-
-Equipe 03: Guilherme Henrique e Elieudo
