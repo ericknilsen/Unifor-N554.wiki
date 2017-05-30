@@ -6,7 +6,7 @@
 
 ### Datas importantes
 - 30/03/2017 - Trabalho de implementação - Parte 1 (Protótipo - telas, menu e navegação)
-- 08/06/2017 - Trabalho de implementação - Parte 2 (Back-end, integração com a camada de visão)
+- 06/06/2017 - Trabalho de implementação - Parte 2 (Back-end, integração com a camada de visão)
 
 
 ### Notas de aulas
