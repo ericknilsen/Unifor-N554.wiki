@@ -1,6 +1,6 @@
 ## N554 - Tecnologias Internet I
 
-### Plano de ensino
+### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNZVo1Mi1wQVF2MUE/view?usp=sharing)
 
 ### Notas
 
@@ -12,7 +12,7 @@
 
 ### Notas de aulas
 
-Aula 00 - Apresentação da disciplina
+[Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1OadjFfNgOiOJk3c6vsIH4NKlWp2xT1fq1ZPFsi3t8pM/edit?usp=sharing)
 
 Aula 01 - Aplicações Web
 
