@@ -14,7 +14,7 @@
 
 [Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1OadjFfNgOiOJk3c6vsIH4NKlWp2xT1fq1ZPFsi3t8pM/edit?usp=sharing)
 
-Aula 01 - Fundamentos de Aplicações Web
+[Aula 01 - Fundamentos de Aplicações Web](https://docs.google.com/presentation/d/1J-9syg8__oRgNnC5ChW0kj1LULlF37T_nV9F5lJ7njY/edit?usp=sharing)
 
 Aula 02 - Desenvolvimento de aplicações front-end com AngularJS e Bootstrap
 
