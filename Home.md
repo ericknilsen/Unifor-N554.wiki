@@ -5,7 +5,7 @@
 ### [Notas](https://docs.google.com/spreadsheets/d/13B_ebZAgvC_NPMwrfLExhFcyMQkzjRWLMRlTpbd8xTQ/edit?usp=sharing)
 
 ### Datas importantes
-- 05/09/2017 - Prova
+- 19/09/2017 - Prova
 - 26/09/2017 - Trabalho de implementação - Parte 1 (Protótipo - telas, menu e navegação)
 - 12/12/2017 - Trabalho de implementação - Parte 2 (Back-end, integração com a camada de visão)
 
