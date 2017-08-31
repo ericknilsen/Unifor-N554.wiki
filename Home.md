@@ -37,3 +37,5 @@ Aula 05 - Persistência ORM com JPA
 [Controle de versão](https://github.com/ericknilsen/Unifor-T185/wiki/Aula-09:-Controle-de-Vers%C3%A3o)
 
 [GitHub e Eclipse](https://github.com/ericknilsen/Aulas/wiki/Manual-GIt---Eclipse)
+
+[Configuração do CORS](https://github.com/ericknilsen/Unifor-T185/wiki/Aula-05:-Integra%C3%A7%C3%A3o-das-Camadas-de-Vis%C3%A3o-e-Servi%C3%A7o) 
