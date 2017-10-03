@@ -20,7 +20,7 @@
 
 [Aula 03 - Serviços Web](https://docs.google.com/presentation/d/1VY0JFbT4IaZTGvE1yRAfIos3qebZ4Am3zHpXsJLthNk/edit?usp=sharing)
 
-Aula 04 - Construção de componentes de negócio com EJB
+[Aula 04 - Construção de componentes de negócio com EJB](https://docs.google.com/presentation/d/18JF9XRv2Q7fX1MbOLnvweP_zN4kDzrWy3_aOy9Qci6M/edit?usp=sharing)
 
 Aula 05 - Persistência ORM com JPA
 
