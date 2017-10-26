@@ -22,7 +22,7 @@
 
 [Aula 04 - Construção de componentes de negócio com EJB](https://docs.google.com/presentation/d/18JF9XRv2Q7fX1MbOLnvweP_zN4kDzrWy3_aOy9Qci6M/edit?usp=sharing)
 
-Aula 05 - Persistência ORM com JPA
+[Aula 05 - Persistência ORM com JPA](https://docs.google.com/presentation/d/1LrFIsdyL8OUCkYFjPZwu_O63fjDpLPhZyRUYmN1r4sY/edit?usp=sharing)
 
 ### Laboratório
 
